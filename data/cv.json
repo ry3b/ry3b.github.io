@@ -11,7 +11,7 @@
   "education": [
     {
       "institution": "University of Nebraska-Lincoln",
-      "degree": "B.S. Mathematics and Data Science, Minor in Computer Science (requirements completed; declaration in progress)",
+      "degree": "B.S. Mathematics and Data Science, Minor in Computer Science",
       "location": "Lincoln, NE",
       "start": "2023-08",
       "end": "2027-05",
@@ -158,14 +158,6 @@
       "tech": "python, lean 4",
       "year": "2026",
       "resume": true
-    },
-    {
-      "name": "Poker Trainer",
-      "url": "",
-      "blurb": "A terminal and Tkinter drill trainer for poker skills: pot odds, combos, equity, bet sizing, push/fold and ICM, with an adaptive scheduler that weights drills by weakness and staleness.",
-      "tech": "python",
-      "year": "2026",
-      "resume": false
     },
     {
       "name": "Autoresearch machine",
