@@ -6,7 +6,8 @@
     "site": "ry3b.github.io",
     "github": "ry3b",
     "location": "Lincoln, NE",
-    "resume_summary": ""
+    "resume_summary": "",
+    "research_interests": "Algorithms, randomized algorithms and derandomization, the probabilistic method, graph theory"
   },
   "education": [
     {
@@ -16,9 +17,7 @@
       "start": "2023-08",
       "end": "2027-05",
       "details": [
-        "GPA 3.88/4.00, University Honors Program",
-        "President of Pi Mu Epsilon and Math Club",
-        "D&F Eastman, Regents and Nebraska Career Scholarships (every semester); Dean's List, four semesters"
+        "GPA 3.88/4.00, University Honors Program"
       ],
       "resume": true,
       "expected": true
@@ -42,8 +41,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Studied Ta-Shma's epsilon-balanced code construction",
-        "Found simplifications of, and improvements to, the Hsieh–Mohanty–Zhang construction"
+        "Studied explicit constructions of epsilon-balanced codes from walks on expander graphs (Ta-Shma; Hsieh–Mohanty–Zhang)",
+        "Worked on simplifying the Hsieh–Mohanty–Zhang construction and its analysis, finding simpler variants and small improvements"
       ],
       "resume": true,
       "dates": "Summer 2026",
@@ -57,8 +56,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Proved t-uniform hypergraphicality is FPT in (k, t) for compressed degree sequences, extending known bounded-range results",
-        "Reduced realizability to integer programming feasibility via bounded-dimension spectra and balancing hinge-flips"
+        "Studied the complexity of deciding whether a degree sequence is realizable by a t-uniform hypergraph (NP-complete for t at least 3), for sequences given compactly as k distinct degrees with multiplicities",
+        "Proved fixed-parameter tractability in (k, t): decomposed hyperedges by type into a bounded-dimension spectrum, showed via balancing hinge-flips that every feasible spectrum is realizable, and solved the resulting integer program with Lenstra's algorithm (arXiv:2606.08523)"
       ],
       "resume": true,
       "dates": "Spring 2026",
@@ -72,8 +71,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Improved exponential-time algorithms for sumset recognition, an NP-complete problem in additive combinatorics",
-        "Sharpened branching strategies and base-case parameters for graph-theoretic reductions"
+        "Studied exact exponential-time algorithms for sumset recognition (deciding whether a set of integers is a sumset), an NP-complete problem in additive combinatorics",
+        "Designed branching algorithms and refined their analysis (branching rules, base cases, graph-theoretic reductions) to improve the worst-case running time"
       ],
       "resume": true,
       "dates": "Summer 2025",
@@ -87,12 +86,12 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Applied Ciucu's Factorization Theorem to decompose tiling enumeration problems into tractable subproblems, after an independent study of the survey literature",
-        "Computed exact tiling counts by applying the Lindström–Gessel–Viennot theorem to determinants of binomial coefficient matrices"
+        "Studied the enumeration of lozenge tilings of hexagons with triangular holes, after an independent study of the survey literature",
+        "Used Ciucu's factorization theorem to split symmetric regions into simpler halves, and computed exact counts with the Lindström–Gessel–Viennot lemma as determinants of binomial-coefficient matrices"
       ],
       "resume": true,
       "dates": "Summer 2024",
-      "resume_brief": false
+      "resume_brief": true
     },
     {
       "role": "Undergraduate Researcher, quantum LDPC codes",
@@ -102,8 +101,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Categorizing stopping sets in hypergraph product codes",
-        "Understanding Gallager syndrome decoding outcomes for quantum codes"
+        "Studying stopping sets in hypergraph product codes, the error patterns on which iterative decoders get stuck",
+        "Analyzing when syndrome-based Gallager decoding succeeds or fails on quantum LDPC codes"
       ],
       "resume": true,
       "dates": "Fall 2026",
@@ -118,9 +117,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Extended the project beyond its initial reading goals by implementing a modified Deffuant-Weisbuch model in Python",
-        "Ran systematic parameter-variation experiments in which opinions converged to consensus on diagonal grid graphs",
-        "Identified future directions on alternative graph topologies"
+        "Studied the Deffuant–Weisbuch bounded-confidence model of opinion dynamics on diagonal grid graphs",
+        "Implemented a modified model in Python and ran parameter sweeps, in which opinions converged to consensus; identified directions for other graph topologies"
       ],
       "resume": false,
       "resume_brief": true
@@ -200,7 +198,7 @@
           "name": "Conjecture and Proof",
           "code": "BSM C&P",
           "grad": false,
-          "resume": false
+          "resume": true
         },
         {
           "name": "Discrete and Convex Geometry",
@@ -364,11 +362,6 @@
   ],
   "talks": [
     {
-      "text": "Hypergraph Degree Sequences and Fixed-Parameter Tractability: Research Plan",
-      "detail": "Budapest Semesters in Mathematics",
-      "year": "2026"
-    },
-    {
       "text": "Fixed-Parameter Tractability of t-Uniform Hypergraphicality",
       "detail": "Budapest Semesters in Mathematics",
       "year": "2026"
@@ -379,11 +372,6 @@
       "year": "2026"
     },
     {
-      "text": "How UNL Opened Doors in Mathematics",
-      "detail": "UNL College Prep Talk",
-      "year": "2026"
-    },
-    {
       "text": "Algorithms for the Sumset Recognition Problem",
       "detail": "Harvey Mudd College REU Symposium",
       "year": "2025"
@@ -391,11 +379,6 @@
     {
       "text": "Combinatorial Game Theory",
       "detail": "UNL Directed Reading Program Symposium",
-      "year": "2025"
-    },
-    {
-      "text": "Mathematics at UNL",
-      "detail": "Marshall Recruitment Talk for High School Students",
       "year": "2025"
     },
     {
@@ -439,15 +422,12 @@
       "area": "Programming and tools",
       "items": [
         "Python",
-        "MATLAB",
-        "Java",
-        "SQL",
+        "Lean 4",
         "LaTeX",
-        "PyTorch",
-        "TensorFlow",
-        "LangChain",
-        "n8n",
-        "Lean 4"
+        "Java",
+        "MATLAB",
+        "SQL",
+        "PyTorch"
       ]
     }
   ],
@@ -456,13 +436,13 @@
       "text": "President, Pi Mu Epsilon",
       "detail": "University of Nebraska-Lincoln",
       "year": "2026",
-      "resume": false
+      "resume": true
     },
     {
       "text": "President, Math Club",
       "detail": "University of Nebraska-Lincoln",
       "year": "2026",
-      "resume": false
+      "resume": true
     },
     {
       "text": "Directed Reading Program: opinion dynamics; measure-theoretic probability",
@@ -486,6 +466,18 @@
       "text": "Poker Club",
       "detail": "University of Nebraska-Lincoln",
       "year": "2024",
+      "resume": false
+    },
+    {
+      "text": "Outreach talk: How UNL Opened Doors in Mathematics",
+      "detail": "UNL College Prep Talk",
+      "year": "2026",
+      "resume": false
+    },
+    {
+      "text": "Outreach talk: Mathematics at UNL",
+      "detail": "Marshall Recruitment Talk for High School Students",
+      "year": "2025",
       "resume": false
     }
   ],

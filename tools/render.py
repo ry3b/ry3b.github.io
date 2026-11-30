@@ -119,12 +119,11 @@ def simple(rows, key="text"):
     """awards / talks / teaching: {text, detail, year}."""
     out = []
     for row in sorted(rows, key=lambda r: str(r.get("year", "")), reverse=True):
-        out.append(entry(
-            esc(str(row.get("year", ""))),
-            fill(row.get(key), key),
-            esc(row.get("detail", "")),
-            "",
-        ))
+        # one line per row: "Title, detail" with the year on the right
+        title = fill(row.get(key), key)
+        if row.get("detail"):
+            title += r"\textnormal{, \emph{%s}}" % esc(row["detail"])
+        out.append(entry(esc(str(row.get("year", ""))), title, "", ""))
     return out
 
 
@@ -215,17 +214,19 @@ def render_resume(data, style_name="ats"):
 def render(data, style_name):
     p = data["profile"]
     head = r"\cvhead{%s}{%s}" % (fill(p.get("name"), "name"), contact(p))
+    if p.get("research_interests"):
+        head += r"\par\vspace{-2pt}\begin{center}\small\emph{Research interests:} %s\end{center}\vspace{-4pt}" % esc(p["research_interests"])
     return document(style_name, head, [
         ("Education", education(data.get("education", []))),
-        ("Research Experience", research(data.get("research", []))),
         ("Preprints and Publications", papers(data.get("papers", []), p.get("name"))),
+        ("Research Experience", research(data.get("research", []))),
         ("Awards and Honors", simple(data.get("awards", []))),
         ("Talks", simple(data.get("talks", []))),
         ("Teaching", simple(data.get("teaching", []))),
-        ("Activities", simple(data.get("activities", []))),
+        ("Service, Outreach and Activities", simple(data.get("activities", []))),
         ("Projects", projects(data.get("projects", []))),
-        ("Selected Coursework (graduate courses in bold)", coursework(data.get("coursework", []))),
-        ("Skills", skills(data.get("skills", []))),
+        ("Coursework (graduate courses in bold) and Skills",
+         coursework(data.get("coursework", []), resume_only=True) + skills(data.get("skills", []))),
     ])
 
 

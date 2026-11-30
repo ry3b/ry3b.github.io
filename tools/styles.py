@@ -23,10 +23,10 @@ COMMON = r"""
 
 
 TIMES = COMMON + r"""
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=0.65in]{geometry}
 \usepackage{newtxtext}
 \titleformat{\section}{\normalfont\bfseries\large}{}{0em}{}[\vspace{-8pt}\rule{\textwidth}{0.4pt}]
-\titlespacing*{\section}{0pt}{15pt}{7pt}
+\titlespacing*{\section}{0pt}{8pt}{3pt}
 \newcommand{\cvhead}[2]{%
   \begin{center}
     {\LARGE #1}\\[5pt]
@@ -36,7 +36,7 @@ TIMES = COMMON + r"""
   \noindent\begin{minipage}[t]{0.735\textwidth}\raggedright #1\end{minipage}\hfill
   \begin{minipage}[t]{0.245\textwidth}\raggedleft #2\end{minipage}\par}
 \newcommand{\cventry}[4]{%
-  \par\vspace{5pt}%
+  \par\vspace{2pt}%
   \tworow{\textbf{#2}}{\small #1}%
   \ifne{#3#4}{\tworow{\small\itshape #3}{\small #4}}}
 \newcommand{\cvpaper}[4]{%
@@ -45,10 +45,10 @@ TIMES = COMMON + r"""
   \ifne{#2}{{\small #2}\par}%
   \ifne{#3}{{\small\itshape #3}\par}%
   \ifne{#4}{{\small #4}\par}}
-\newcommand{\courseline}[2]{\par\vspace{4pt}\textbf{#1.} #2\par}
+\newcommand{\courseline}[2]{\par\vspace{2pt}\textbf{#1.} #2\par}
 \newcommand{\plainline}[1]{\par\vspace{4pt}#1\par}
 \newlist{cvbullets}{itemize}{1}
-\setlist[cvbullets]{leftmargin=1.3em,topsep=3pt,itemsep=1pt,parsep=0pt,label=\textendash}
+\setlist[cvbullets]{leftmargin=1.3em,topsep=1pt,itemsep=0pt,parsep=0pt,label=\textendash}
 """
 
 # Resume: every line is linear text in reading order, so a parser reads it the
@@ -82,7 +82,7 @@ ATS = COMMON + r"""
 \setlist[cvbullets]{leftmargin=1.2em,topsep=0pt,itemsep=0pt,parsep=0pt,label=\textbullet}
 """
 
-DOCCLASS = r"\documentclass[11pt]{article}"
+DOCCLASS = r"\documentclass[10pt]{article}"
 # the resume runs a size smaller: it has to fit one page and be skimmed, not read
 DOCCLASS_RESUME = r"\documentclass[10pt]{article}"
 

@@ -79,6 +79,7 @@ const SECTIONS = [
     fields:[ {k:'name',t:T.text,req:1}, {k:'email',t:T.text}, {k:'email_school',t:T.text},
              {k:'site',t:T.text}, {k:'github',t:T.text}, {k:'phone',t:T.text},
              {k:'location',t:T.text},
+             {k:'research_interests',t:T.area,wide:1,hint:'One line under your name on the CV.'},
              {k:'resume_summary',t:T.area,wide:1,hint:'Optional one-liner at the top of the resume. Leave empty to hide it.'} ] },
 
   { key:'education', label:'Education', kind:'list', name:e=>e.institution||'(new)',
