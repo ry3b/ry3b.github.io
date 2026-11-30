@@ -207,7 +207,7 @@ def render_resume(data, style_name="ats"):
         # no URLs on the resume: the repos are on the GitHub profile in the header
         ("Projects", projects([dict(pr, url="") for pr in keep(data.get("projects", []))])),
         ("Skills", skills(data.get("skills", []))),
-        ("Relevant Coursework", coursework_line(data.get("coursework", []))),
+        ("Relevant Coursework (graduate in bold)", coursework_line(data.get("coursework", []))),
         ("Activities", activity_line(keep(data.get("activities", [])))),
     ])
 
@@ -224,7 +224,7 @@ def render(data, style_name):
         ("Teaching", simple(data.get("teaching", []))),
         ("Activities", simple(data.get("activities", []))),
         ("Projects", projects(data.get("projects", []))),
-        ("Selected Coursework", coursework(data.get("coursework", []))),
+        ("Selected Coursework (graduate courses in bold)", coursework(data.get("coursework", []))),
         ("Skills", skills(data.get("skills", []))),
     ])
 

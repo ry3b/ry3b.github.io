@@ -11,14 +11,14 @@
   "education": [
     {
       "institution": "University of Nebraska-Lincoln",
-      "degree": "B.S. Mathematics and Data Science, Minor in Computer Science",
+      "degree": "B.S. Mathematics and Data Science, Minor in Computer Science (requirements completed; declaration in progress)",
       "location": "Lincoln, NE",
       "start": "2023-08",
       "end": "2027-05",
       "details": [
-        "GPA 3.92/4.00, University Honors Program",
-        "President of Pi Mu Epsilon and Math Club; Putnam Exam Practice",
-        "D&F Eastman, Regents and Nebraska Career Scholarships; Dean's List every semester"
+        "GPA 3.88/4.00, University Honors Program",
+        "President of Pi Mu Epsilon and Math Club",
+        "D&F Eastman, Regents and Nebraska Career Scholarships (every semester); Dean's List, four semesters"
       ],
       "resume": true,
       "expected": true
@@ -43,7 +43,7 @@
       "end": "",
       "highlights": [
         "Studied Ta-Shma's epsilon-balanced code construction",
-        "Found simpler constructions and minor improvements to the Hsieh-Mohanty-Zhang construction"
+        "Found simplifications of, and improvements to, the Hsieh–Mohanty–Zhang construction"
       ],
       "resume": true,
       "dates": "Summer 2026",
@@ -53,7 +53,7 @@
       "role": "Research Assistant, t-uniform hypergraph degree sequences and FPT algorithms",
       "org": "Budapest Semesters in Mathematics",
       "location": "Budapest, Hungary",
-      "advisor": "Professor Istvan Miklos",
+      "advisor": "Professor István Miklós",
       "start": "",
       "end": "",
       "highlights": [
@@ -87,8 +87,8 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Applied Ciucu's Factorization Theorem to decompose tiling enumeration problems into tractable subproblems, working up through independent study of survey papers",
-        "Computed exact tiling counts by applying the Lindstrom-Gessel-Viennot theorem to determinants of binomial coefficient matrices"
+        "Applied Ciucu's Factorization Theorem to decompose tiling enumeration problems into tractable subproblems, after an independent study of the survey literature",
+        "Computed exact tiling counts by applying the Lindström–Gessel–Viennot theorem to determinants of binomial coefficient matrices"
       ],
       "resume": true,
       "dates": "Summer 2024",
@@ -119,8 +119,8 @@
       "end": "",
       "highlights": [
         "Extended the project beyond its initial reading goals by implementing a modified Deffuant-Weisbuch model in Python",
-        "Ran systematic parameter variation experiments showing that opinions invariably converge to consensus on diagonal grid graphs",
-        "Proved the discovered properties and identified future directions on alternative graph topologies"
+        "Ran systematic parameter-variation experiments in which opinions converged to consensus on diagonal grid graphs",
+        "Identified future directions on alternative graph topologies"
       ],
       "resume": false,
       "resume_brief": true
@@ -195,13 +195,13 @@
         {
           "name": "Matroid Theory",
           "code": "BSM/ELTE",
-          "grad": true,
+          "grad": false,
           "resume": true
         },
         {
           "name": "Advanced Combinatorics",
           "code": "BSM CO2",
-          "grad": true,
+          "grad": false,
           "resume": true
         },
         {
@@ -341,25 +341,25 @@
   "awards": [
     {
       "text": "D&F Eastman Scholarship",
-      "detail": "Mathematics Department recognition",
-      "year": "",
+      "detail": "Mathematics Department recognition; every semester",
+      "year": "2023–present",
       "resume": true
     },
     {
       "text": "Regents Scholarship",
-      "detail": "",
-      "year": "",
+      "detail": "every semester",
+      "year": "2023–present",
       "resume": true
     },
     {
       "text": "Nebraska Career Scholarship",
-      "detail": "",
-      "year": "",
+      "detail": "every semester",
+      "year": "2023–present",
       "resume": true
     },
     {
       "text": "Dean's List",
-      "detail": "all semesters",
+      "detail": "Fall 2023, Spring 2024, Fall 2024, Spring 2025",
       "year": "",
       "resume": true
     },
@@ -419,32 +419,27 @@
   ],
   "teaching": [
     {
-      "text": "Teaching Assistant, Calculus I",
+      "text": "Teaching Assistant, Honors Calculus II",
       "detail": "University of Nebraska-Lincoln",
-      "year": "2025"
-    },
-    {
-      "text": "Teaching Assistant, Calculus II",
-      "detail": "",
-      "year": "",
+      "year": "Fall 2026",
       "resume": true
     },
     {
       "text": "Learning Assistant, Analysis",
-      "detail": "",
-      "year": "",
+      "detail": "University of Nebraska-Lincoln",
+      "year": "Fall 2026",
       "resume": true
     },
     {
-      "text": "Teaching Assistant, Honors Calculus II",
-      "detail": "",
-      "year": "",
+      "text": "Teaching Assistant, Calculus II",
+      "detail": "University of Nebraska-Lincoln",
+      "year": "Fall 2025",
       "resume": true
     },
     {
       "text": "Tap Dance Instructor",
-      "detail": "Chase the Spirit of Dance, Lincoln NE and Create 308, Grand Island NE (2018-2024)",
-      "year": "2024"
+      "detail": "Chase the Spirit of Dance, Lincoln NE and Create 308, Grand Island NE",
+      "year": "2018–2024"
     }
   ],
   "skills": [
@@ -478,15 +473,15 @@
       "resume": false
     },
     {
-      "text": "Directed Reading Program (combinatorial game theory, measure-theoretic probability, opinion dynamics)",
-      "detail": "with Noah Walker",
+      "text": "Directed Reading Program: opinion dynamics; measure-theoretic probability",
+      "detail": "mentor: Nick White",
       "year": "2024",
       "resume": false
     },
     {
-      "text": "Putnam Exam Practice",
-      "detail": "University of Nebraska-Lincoln",
-      "year": "2024",
+      "text": "Directed Reading Program: combinatorial game theory",
+      "detail": "mentor: Noah Walker",
+      "year": "2025",
       "resume": false
     },
     {
