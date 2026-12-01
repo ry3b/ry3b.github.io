@@ -34,7 +34,7 @@
   ],
   "research": [
     {
-      "role": "Research Assistant — pseudorandomness",
+      "role": "Undergraduate Researcher",
       "org": "North Carolina State University",
       "location": "Raleigh, NC",
       "advisor": "Professor Chin Ho Lee",
@@ -49,7 +49,7 @@
       "resume_brief": false
     },
     {
-      "role": "Research Assistant, t-uniform hypergraph degree sequences and FPT algorithms",
+      "role": "Undergraduate Researcher",
       "org": "Budapest Semesters in Mathematics",
       "location": "Budapest, Hungary",
       "advisor": "Professor István Miklós",
@@ -64,7 +64,7 @@
       "resume_brief": false
     },
     {
-      "role": "Summer Researcher — algorithm design",
+      "role": "Undergraduate Researcher",
       "org": "Harvey Mudd College",
       "location": "Claremont, CA",
       "advisor": "Professor Tim Randolph",
@@ -79,7 +79,7 @@
       "resume_brief": false
     },
     {
-      "role": "Undergraduate Researcher — tiling theory",
+      "role": "Undergraduate Researcher",
       "org": "University of Nebraska-Lincoln",
       "location": "Lincoln, NE",
       "advisor": "Professor Tri Lai",
@@ -94,7 +94,7 @@
       "resume_brief": true
     },
     {
-      "role": "Undergraduate Researcher, quantum LDPC codes",
+      "role": "Undergraduate Researcher",
       "org": "University of Nebraska-Lincoln",
       "location": "Lincoln, NE",
       "advisor": "Professor Christine Kelley",
