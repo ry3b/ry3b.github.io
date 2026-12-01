@@ -14,8 +14,11 @@ MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun",
 
 
 def esc(s):
-    """Escape a plain string for LaTeX."""
-    return "".join(SPECIALS.get(c, c) for c in str(s))
+    """Escape a plain string for LaTeX; $...$ spans pass through as math."""
+    parts = re.split(r"(\$[^$]+\$)", str(s))
+    return "".join(part if (len(part) > 1 and part[0] == part[-1] == "$")
+                   else "".join(SPECIALS.get(c, c) for c in part)
+                   for part in parts)
 
 
 def fill(value, label):

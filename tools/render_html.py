@@ -5,7 +5,24 @@ so the hand-written CSS keeps working untouched.
 """
 import re
 
-from html import escape as e
+from html import escape as _escape
+
+# cv.json may hold inline LaTeX math ($t$, $\varepsilon$); the HTML pages show it as plain text
+_MATH = {r"\varepsilon": "\u03b5", r"\epsilon": "\u03b5", r"\geq": "\u2265", r"\ge": "\u2265",
+         r"\leq": "\u2264", r"\le": "\u2264", r"\,": "", "{": "", "}": ""}
+
+
+def _demath(text):
+    def plain(m):
+        body = m.group(1)
+        for k, v in _MATH.items():
+            body = body.replace(k, v)
+        return body
+    return re.sub(r"\$([^$]+)\$", plain, str(text))
+
+
+def e(text, quote=True):
+    return _escape(_demath(text), quote)
 
 IND = " " * 4
 

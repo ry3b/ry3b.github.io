@@ -41,7 +41,7 @@
       "start": "",
       "end": "",
       "highlights": [
-        "Studied explicit constructions of epsilon-balanced codes from walks on expander graphs (Ta-Shma; Hsieh–Mohanty–Zhang)",
+        "Studied explicit constructions of $\\varepsilon$-balanced codes from walks on expander graphs (Ta-Shma; Hsieh–Mohanty–Zhang)",
         "Worked on simplifying the Hsieh–Mohanty–Zhang construction and its analysis, finding simpler variants and small improvements"
       ],
       "resume": true,
@@ -49,15 +49,15 @@
       "resume_brief": false
     },
     {
-      "role": "Undergraduate Researcher, t-uniform hypergraph degree sequences and FPT algorithms",
+      "role": "Undergraduate Researcher, $t$-uniform hypergraph degree sequences and FPT algorithms",
       "org": "Budapest Semesters in Mathematics",
       "location": "Budapest, Hungary",
       "advisor": "Professor István Miklós",
       "start": "",
       "end": "",
       "highlights": [
-        "Studied the complexity of deciding whether a degree sequence is realizable by a t-uniform hypergraph (NP-complete for t at least 3), for sequences given compactly as k distinct degrees with multiplicities",
-        "Proved fixed-parameter tractability in (k, t): decomposed hyperedges by type into a bounded-dimension spectrum, showed via balancing hinge-flips that every feasible spectrum is realizable, and solved the resulting integer program with Lenstra's algorithm (arXiv:2606.08523)"
+        "Studied the complexity of deciding whether a degree sequence is realizable by a $t$-uniform hypergraph (NP-complete for $t \\ge 3$), for sequences given compactly as $k$ distinct degrees with multiplicities",
+        "Proved fixed-parameter tractability in $(k,t)$: decomposed hyperedges by type into a bounded-dimension spectrum, showed via balancing hinge-flips that every feasible spectrum is realizable, and solved the resulting integer program with Lenstra's algorithm (arXiv:2606.08523)"
       ],
       "resume": true,
       "dates": "Spring 2026",
@@ -126,7 +126,7 @@
   ],
   "papers": [
     {
-      "title": "Fixed-Parameter Tractability of t-Uniform Hypergraphicality",
+      "title": "Fixed-Parameter Tractability of $t$-Uniform Hypergraphicality",
       "authors": [
         "Riley Brown",
         "Istvan Miklos"
@@ -362,7 +362,7 @@
   ],
   "talks": [
     {
-      "text": "Fixed-Parameter Tractability of t-Uniform Hypergraphicality",
+      "text": "Fixed-Parameter Tractability of $t$-Uniform Hypergraphicality",
       "detail": "Budapest Semesters in Mathematics",
       "year": "2026"
     },

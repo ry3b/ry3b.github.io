@@ -25,6 +25,7 @@ COMMON = r"""
 TIMES = COMMON + r"""
 \usepackage[margin=0.65in]{geometry}
 \usepackage{newtxtext}
+\usepackage{newtxmath}
 \titleformat{\section}{\normalfont\bfseries\large}{}{0em}{}[\vspace{-8pt}\rule{\textwidth}{0.4pt}]
 \titlespacing*{\section}{0pt}{8pt}{3pt}
 \newcommand{\cvhead}[2]{%
@@ -57,6 +58,7 @@ TIMES = COMMON + r"""
 ATS = COMMON + r"""
 \usepackage[top=0.5in,bottom=0.5in,left=0.65in,right=0.65in]{geometry}
 \usepackage{newtxtext}
+\usepackage{newtxmath}
 \makeatletter
 \renewcommand\normalsize{\@setfontsize\normalsize{9.5}{11.2}}
 \renewcommand\small{\@setfontsize\small{8.8}{10.3}}
